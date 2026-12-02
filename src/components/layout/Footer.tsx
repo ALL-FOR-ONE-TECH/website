@@ -6,6 +6,8 @@ const footerLinks = {
     { href: '/about', label: 'About Us' },
     { href: '/services', label: 'Services' },
     { href: '/projects', label: 'Projects' },
+    { href: '/support', label: 'Support' },
+    { href: '/contact', label: 'Contact' },
   ],
   services: [
     { href: '/services#web', label: 'Web Development' },

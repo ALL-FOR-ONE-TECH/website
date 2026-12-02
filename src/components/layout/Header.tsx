@@ -9,6 +9,7 @@ const navLinks = [
   { href: '/services', label: 'Services', hasDropdown: true },
   { href: '/projects', label: 'Projects' },
   { href: '/about', label: 'About' },
+  { href: '/support', label: 'Support' },
   { href: '/contact', label: 'Contact' },
 ]
 
