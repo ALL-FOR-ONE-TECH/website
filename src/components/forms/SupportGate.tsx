@@ -6,7 +6,7 @@ import { useState, useEffect, useRef } from 'react'
 // so static HTML scrapers cannot harvest the raw Google Form URL.
 const FORM_PARTS_B64 = [
   'aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZm9ybXMvZC9lLw==',
-  'MUZBSXBRTFNmYi1IRjlLV3A3T2U0VWNiVTUtVEZ2NjhjcnFkb3VDdER0UWxNZHRrQlhfbnl5QQ==',
+  'MUZBSXBRTFNmYi1IRjlLV3A3T2U0VWNiVTUtVEZ2ZzZYY3JxZG91Q3REdFFsTWR0a0JYX255eUE=',
   'L3ZpZXdmb3JtP2VtYmVkZGVkPXRydWU=',
 ]
 
